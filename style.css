@@ -349,3 +349,9 @@ h1 {
         padding: 15px;
     }
 }
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
